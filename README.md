@@ -21,10 +21,10 @@ V.I.R.U.S. brings these stories together.
 
 ### The platform is built around five principles:
 
-**🔴 Real-time**  
+** Real-time**  
 Continuously discover and surface new stories.
 
-**🧠 Intelligent**  
+** Intelligent**  
 Use AI to categorize, summarize, extract entities, analyze sentiment, and enrich articles.
 
 **🔎 Unified**  
@@ -473,15 +473,8 @@ V.I.R.U.S. supports configurable news sources and bulk source management.
 ### OPML support
 
 Sources can be:
-
 - Imported from OPML
 - Exported to OPML
 - Deduplicated automatically
 
-This makes migration from other feed readers easier.
-
----
-
-# ⚙️ Runtime Configuration
-
-Important platform behavior can be
+This makes migration from other feed readers easier..
